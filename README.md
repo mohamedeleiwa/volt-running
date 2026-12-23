@@ -1,5 +1,8 @@
 # VOLT Running
 
+
+[![Quality checks](https://github.com/mohamedeleiwa/volt-running/actions/workflows/quality.yml/badge.svg)](https://github.com/mohamedeleiwa/volt-running/actions/workflows/quality.yml)
+
 ![VOLT Running](assets/images/volt.webp)
 
 **Interactive shoe finder and cart experience** by [Mohamed Eleiwa](https://github.com/mohamedeleiwa).
